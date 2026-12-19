@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#080a0d">
+  <title>WEP SOLUTION | لوحة الإدارة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="admin-header"><a class="admin-brand" href="index.html"><span>W</span> WEP <b>SOLUTION</b></a><div><span id="adminUser">لوحة الإدارة</span><button id="logoutBtn" hidden>تسجيل الخروج</button></div></header>
+  <main class="admin-wrap">
+    <section class="login-panel" id="loginPanel">
+      <div class="admin-kicker">PRIVATE ACCESS</div><h1>تسجيل الدخول</h1><p>لوحة إدارة طلبات التواصل الخاصة بـ WEP SOLUTION.</p>
+      <form id="loginForm"><label>البريد الإلكتروني<input type="email" name="email" required autocomplete="username"></label><label>كلمة المرور<input type="password" name="password" required autocomplete="current-password"></label><button type="submit">دخول آمن ↗</button><div id="loginStatus" class="status"></div></form>
+      <small>يجب إنشاء مستخدم Admin من Supabase Auth وإضافته إلى جدول admin_users أولًا.</small>
+    </section>
+    <section id="dashboard" hidden>
+      <div class="dash-heading"><div><div class="admin-kicker">OVERVIEW</div><h1>طلبات التواصل</h1><p>راجع العملاء المحتملين وتابع حالة كل طلب.</p></div><button id="refreshBtn" class="refresh">تحديث البيانات ↻</button></div>
+      <div class="stats"><article><small>إجمالي الطلبات</small><b id="totalCount">—</b></article><article><small>طلبات جديدة</small><b id="newCount">—</b></article><article><small>تم التواصل</small><b id="contactedCount">—</b></article></div>
+      <div class="table-wrap"><div class="table-top"><h2>كل الطلبات</h2><input id="searchInput" placeholder="ابحث بالاسم أو الهاتف..."></div><div class="table-scroll"><table><thead><tr><th>الاسم</th><th>الهاتف</th><th>النشاط</th><th>الخدمة</th><th>التاريخ</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody id="leadsBody"><tr><td colspan="7">جارٍ التحميل...</td></tr></tbody></table></div></div>
+      <div class="status" id="dashboardStatus" role="status"></div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="admin.js"></script>
+</body></html>
