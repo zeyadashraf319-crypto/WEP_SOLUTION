@@ -4,8 +4,8 @@
   لا تضع service_role key أو كلمة مرور قاعدة البيانات هنا أبدًا.
 */
 window.WEP_CONFIG = {
-  SUPABASE_URL: "YOUR_SUPABASE_PROJECT_URL",
-  SUPABASE_ANON_KEY: "YOUR_SUPABASE_ANON_KEY",
-  WHATSAPP_NUMBER: "", // مثال: 2010XXXXXXXX بدون +
-  CONTACT_EMAIL: "hello@wepsolution.com"
+  SUPABASE_URL: "https://rtpmtfjwpybkvritmrdn.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_ytgHdma1Ubxri7Uq8AcmJw_nSvctzau",
+  WHATSAPP_NUMBER: "201276755570",
+  CONTACT_EMAIL: "Zeyadashraf319@gmail.com"
 };
